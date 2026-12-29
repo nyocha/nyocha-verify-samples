@@ -1,0 +1,16 @@
+{
+  "name": "nyocha-verify-web-sample",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "//": "The wasm and models must be served from your own origin as application/wasm.",
+    "postinstall": "mkdir -p public/nyocha && cp node_modules/@nyocha/verify-web/dist/* public/nyocha/",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "@nyocha/verify-web": "^0.1.0-alpha.5"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

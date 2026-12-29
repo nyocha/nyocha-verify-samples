@@ -1,0 +1,24 @@
+name: nyocha_verify_sample
+description: Minimal Nyocha Verify integration for Flutter.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: ^11.3.1
+
+  # The plugin is not on pub.dev yet. Until it is, point this at the package
+  # however you received it -- a path, or a git ref if you have access:
+  #
+  #   nyocha_verify:
+  #     path: ../../bindings/flutter/nyocha_verify
+  nyocha_verify:
+    path: PLUGIN_PATH_HERE
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,15 @@
+{
+  "name": "nyocha-verify-rn-sample",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start"
+  },
+  "dependencies": {
+    "@nyocha/verify-react-native": "^0.1.0-alpha.5",
+    "react": "18.3.1",
+    "react-native": "0.76.5"
+  }
+}
