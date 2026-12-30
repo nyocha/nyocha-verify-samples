@@ -62,7 +62,7 @@ export default function App(): React.JSX.Element {
             if (cancelled) {
               return;
             }
-            // outcome.proofToken          -> verify on your backend
+            // outcome.proofToken          -> signed receipt of the capture
             // outcome.bestFrameJpegBase64 -> the captured face
             // isLive(), not a comparison. Completion is a frozen const
             // object of numbers with no reverse mapping, so both

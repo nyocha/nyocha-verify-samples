@@ -68,7 +68,7 @@ extension VerifyViewController: Nyocha.Delegate {
     }
 
     func nyochaVerify(didComplete outcome: Outcome) {
-        // outcome.proofToken    -> verify on your backend
+        // outcome.proofToken    -> signed receipt of the capture
         // outcome.bestFrameJpeg -> the captured face, as JPEG data
         let passed = outcome.completion == .live
         preview.finish(

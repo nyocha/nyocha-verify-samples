@@ -75,7 +75,7 @@ class MainActivity : AppCompatActivity() {
 
                 override fun onComplete(outcome: NyochaVerify.Outcome) {
                     if (outcome.isLive) {
-                        // outcome.proofToken    -> verify on your backend
+                        // outcome.proofToken    -> signed receipt of the capture
                         // outcome.bestFrameJpeg -> the captured face as JPEG
                         Toast.makeText(this@MainActivity, "Verified", Toast.LENGTH_SHORT)
                             .show()

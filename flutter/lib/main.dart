@@ -47,7 +47,7 @@ class _VerifyPageState extends State<VerifyPage> {
       setState(() => _session = session);
 
       final outcome = await session.outcome;
-      // outcome.proofToken    -> verify on your backend
+      // outcome.proofToken    -> signed receipt of the capture
       // outcome.bestFrameJpeg -> the captured face, as JPEG bytes
       setState(() {
         _status = outcome.completion == Completion.live

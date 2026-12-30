@@ -45,7 +45,6 @@ licence we issue -- see below.
 
 These samples are published so you can copy them. The SDK is proprietary and
 runs unlicensed on any device or domain, indefinitely — but unlicensed builds
-carry a `TEST MODE` watermark and stamp every proof receipt `sandbox`, which a
-production verifier refuses.
+carry a `TEST MODE` watermark and stamp every capture receipt `sandbox`.
 
-Going to production needs a lease: **nyochalens@gmail.com**
+Going to production is a licence we issue by email: **nyochalens@gmail.com**

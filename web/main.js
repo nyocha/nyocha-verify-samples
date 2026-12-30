@@ -47,9 +47,7 @@ button.addEventListener('click', async () => {
     status.textContent = 'Follow the prompts';
     const result = await liveness.run(video);
 
-    // result.proofToken -> verify on your backend. A token checked in the
-    // browser proves nothing: the browser is what you are establishing
-    // trust in.
+    // result.proofToken -> a signed receipt of the capture.
     status.textContent = result.isLive
       ? 'Verified'
       : `Not verified (completion ${result.completion})`;
