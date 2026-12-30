@@ -11,8 +11,8 @@ The SDK itself is documented at
 |---|---|---|
 | [android](android) | `io.github.nyocha:nyocha-verify:0.1.0-alpha09` | Builds; APK carries the natives and model weights |
 | [ios](ios) | SwiftPM, `nyocha-verify-swift` at `0.1.0-alpha03` | Type-checks against the published xcframework |
-| [react-native](react-native) | `@nyocha/verify-react-native@0.1.0-alpha.5` | Type-checks against the published package |
-| [web](web) | `@nyocha/verify-web@0.1.0-alpha.5` | — |
+| [react-native](react-native) | `@nyocha/verify-react-native@0.1.0-alpha.7` | Type-checks against the published package |
+| [web](web) | `@nyocha/verify-web@0.1.0-alpha.6` | — |
 | [flutter](flutter) | `flutter pub add nyocha_verify` | Analyzes against the plugin |
 
 ## The shape of every integration
