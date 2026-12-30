@@ -13,7 +13,7 @@ The SDK itself is documented at
 | [ios](ios) | SwiftPM, `nyocha-verify-swift` at `0.1.0-alpha03` | Type-checks against the published xcframework |
 | [react-native](react-native) | `@nyocha/verify-react-native@0.1.0-alpha.5` | Type-checks against the published package |
 | [web](web) | `@nyocha/verify-web@0.1.0-alpha.5` | — |
-| [flutter](flutter) | **Plugin not published yet** | Analyzes against the plugin |
+| [flutter](flutter) | `flutter pub add nyocha_verify` | Analyzes against the plugin |
 
 ## The shape of every integration
 
@@ -37,10 +37,9 @@ Web is the exception to step 1 — you supply the `<video>` element and the
 **Use `lenient` while evaluating.** `balanced` currently false-rejects real
 faces. Every sample here sets it.
 
-**Verify the proof token on your backend, never on the device.** A token
-checked on the device proves nothing: the device is the thing you are
-establishing trust in. Reference verifiers for Node, Python, Go and PHP ship
-with the SDK.
+**The capture receipt (`proofToken`) is signed on the device.** Keep it with
+the verification record if you need an audit trail. Production access is a
+licence we issue -- see below.
 
 ## Licence
 
