@@ -12,13 +12,7 @@ dependencies:
     sdk: flutter
   permission_handler: ^11.3.1
 
-  # The plugin is not on pub.dev yet. Until it is, point this at the package
-  # however you received it -- a path, or a git ref if you have access:
-  #
-  #   nyocha_verify:
-  #     path: ../../bindings/flutter/nyocha_verify
-  nyocha_verify:
-    path: PLUGIN_PATH_HERE
+  nyocha_verify: ^0.1.0-alpha.1
 
 flutter:
   uses-material-design: true
